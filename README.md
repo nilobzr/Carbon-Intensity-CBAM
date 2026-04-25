@@ -72,7 +72,7 @@ python clean_excel.py
 
 ### What it does
 
-Extracts tabular data from a JRC PDF report on steel and iron emission intensities and saves it to Excel.
+Extracts tabular data from a CBAM PDF report on steel and iron emission intensities and saves it to Excel.
 
 ### Processing steps
 
