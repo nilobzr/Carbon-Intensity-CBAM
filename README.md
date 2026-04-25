@@ -124,4 +124,4 @@ The file `iron_steel_emission_intensities.xlsx` will contain raw extracted table
 
 - Both scripts are designed to be run independently.
 - The CN code truncation logic in Script 1 (8 → 6 digits, keep highest Total) is intentional for CBAM reporting alignment, where 6-digit codes are the standard granularity.
-- If the PDF layout changes between JRC report versions, the table extraction in Script 2 may require adjustment of the header-skip logic.
+- If the PDF layout changes between CBAM report versions, the table extraction in Script 2 may require adjustment of the header-skip logic.
